@@ -28,8 +28,8 @@ section{border-top:1px solid var(--line);padding-block:32px;display:grid;gap:18p
 .grid p,.meta{color:var(--muted)}
 dl{margin:0;display:grid;gap:10px}
 dl div{display:flex;flex-wrap:wrap;gap:4px 16px}
-.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;overflow-wrap:anywhere}a{color:var(--accent)}ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}
-dt{width:120px;font-weight:600}dd{margin:0;flex:1;min-width:200px;font:14px/1.7 var(--mono)}
+.tech{font:12px/1.6 var(--mono);margin:6px 0}.grid .tech{color:var(--accent)}.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;overflow-wrap:anywhere}a{color:var(--accent)}ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+dt{width:190px;font-weight:600}dd{margin:0;flex:1;min-width:200px;font:14px/1.7 var(--mono)}
 </style>
 <style>body{margin:0}*{box-sizing:border-box}</style>
 </head>
@@ -39,7 +39,7 @@ dt{width:120px;font-weight:600}dd{margin:0;flex:1;min-width:200px;font:14px/1.7 
   <div>
     <h1>Sangam Kumar Gupta</h1>
     <p class="role">Backend Developer, 4+ years</p>
-    <p>I build backend systems with Node.js, TypeScript and Python (FastAPI). My work covers invoice and payment management, QR/UPI payments, document OCR and LLM API integration. I have also recently learned RAG.</p>
+    <p>I build production backend platforms in fintech, payments and document processing: invoicing, QR/UPI payments, gold-loan marketplaces and OCR-based Aadhaar identity verification.</p>
     <p class="links"><a href="https://linkedin.com/in/sangam-gupta-302918b3">LinkedIn</a> <span>sangam.gupta311@gmail.com</span></p>
   </div>
 <pre aria-label="Profile summary as an API response"><b>GET /developers/sangam</b>
@@ -47,7 +47,7 @@ dt{width:120px;font-weight:600}dd{margin:0;flex:1;min-width:200px;font:14px/1.7 
 {
   "location": "Gurgaon, India",
   "experience": "4+ years",
-  "stack": ["Node.js", "FastAPI"],
+  "stack": ["Node.js", "MySQL", "Redis"],
   "domain": "fintech",
   "immediate_joiner": true
 }</pre>
@@ -55,12 +55,12 @@ dt{width:120px;font-weight:600}dd{margin:0;flex:1;min-width:200px;font:14px/1.7 
 <section>
   <h2>Work at Fracto Ventures</h2>
   <div class="grid">
-    <div><h3>Invoice and payment management system</h3><p>Pay-in, pay-out and end-to-end invoice tracking, with automated reconciliation against received payments. Node.js, Express.js, MySQL, AWS S3.</p></div>
-    <div><h3>OCR document processing</h3><p>Extracts client-specific data from documents and sends it to webhooks and Google Sheets, with a Python/FastAPI post-processing service.</p></div>
-    <div><h3>OCR dashboard and admin panel</h3><p>Job monitoring, client accounts, invoices and configurable field-extraction rules, set globally or per client.</p></div>
-    <div><h3>LLM file processing</h3><p>Splits files into chunks and sends them with prompts to LLM APIs, with configurable model selection.</p></div>
-    <div><h3>Fracto Pay</h3><p>Scan and pay with QR, and group expenses with equal, percentage or custom splits. Node.js, MySQL, Redis.</p></div>
-    <div><h3>Ruptok marketplace</h3><p>APIs for a gold-loan marketplace: real-time updates, customer onboarding and product listings.</p></div>
+    <div><h3>Invoice and payment management system</h3><p class="tech">Node.js, Express.js, MySQL, AWS S3</p><ul><li>Pay-in, pay-out and end-to-end invoice lifecycle tracking, with document storage on S3.</li><li>Automated reconciliation that settles invoices against received payments.</li><li>APIs for payment processing, payout management and transaction tracking.</li></ul></div>
+    <div><h3>OCR document processing and automation</h3><p class="tech">Python, FastAPI, webhooks, Google Sheets</p><ul><li>Extracts client-specific data from uploaded documents and sends it to webhooks and Google Sheets.</li><li>A post-processing microservice transforms the OCR data before delivery.</li></ul></div>
+    <div><h3>OCR processing and management dashboard</h3><p class="tech">Node.js, Express.js</p><ul><li>Real-time view of extraction jobs, their status and extracted data.</li><li>Scheduled jobs for invoice generation and payment-status sync.</li><li>Clients configure their own override rules and target fields.</li></ul></div>
+    <div><h3>OCR admin panel</h3><p class="tech">Node.js, Express.js</p><ul><li>Manages processing jobs, client accounts, invoices and incoming payments.</li><li>Parser and field-extraction rules set globally or per client.</li></ul></div>
+    <div><h3>Fracto Pay</h3><p class="tech">Node.js, Express.js, MySQL, Redis</p><ul><li>Scan and pay with QR codes.</li><li>Group expenses with equal, percentage or custom splits, plus real-time balances and settlements.</li></ul></div>
+    <div><h3>Ruptok marketplace</h3><p class="tech">Node.js, MySQL</p><ul><li>APIs for a gold-loan and asset-backed finance marketplace.</li><li>Real-time updates, customer onboarding and product listings.</li></ul></div>
   </div>
 </section>
 <section>
@@ -71,12 +71,13 @@ dt{width:120px;font-weight:600}dd{margin:0;flex:1;min-width:200px;font:14px/1.7 
 <section>
   <h2>Skills</h2>
   <dl>
-    <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, C, C++</dd></div>
-    <div><dt>Backend</dt><dd>Node.js, NestJS, Express.js, FastAPI, REST APIs, Microservices, JWT</dd></div>
-    <div><dt>Data</dt><dd>MySQL, PostgreSQL, MongoDB, Redis, Firebase</dd></div>
-    <div><dt>AI</dt><dd>LLM API integration, RAG, embeddings, vector search</dd></div>
-    <div><dt>Cloud and tools</dt><dd>AWS S3, AWS Lambda, Docker, Kafka, Git</dd></div>
+    <div><dt>Languages</dt><dd>JavaScript, TypeScript, Python, C, C++</dd></div>
+    <div><dt>Backend</dt><dd>Node.js, Express.js, NestJS, FastAPI, REST APIs, Microservices, API Gateway, Event-driven workflows, JWT</dd></div>
+    <div><dt>Data</dt><dd>MySQL, PostgreSQL, MongoDB, Redis, Firebase, Caching, Schema design</dd></div>
+    <div><dt>Payments and documents</dt><dd>Payment gateway integration, secure payment workflows, KYC, OCR</dd></div>
+    <div><dt>Cloud and tools</dt><dd>AWS S3, AWS Lambda, Kafka, Git, System design</dd></div>
     <div><dt>Frontend</dt><dd>React.js, Angular</dd></div>
+    <div><dt>Recently learned</dt><dd>RAG</dd></div>
   </dl>
 </section>
 <section>
